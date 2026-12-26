@@ -140,6 +140,8 @@ footer {
 .table-wrap {
   overflow-x: auto;
   margin-bottom: 20px;
+  width:100%;
+  -webkit-overflow-scrolling:touch;
 }
 
 table {
@@ -188,7 +190,8 @@ tbody tr:hover {
 table.simple {
   min-width: 0;
   table-layout: auto;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
+  width:100%;
 }
 
 table.simple th,
